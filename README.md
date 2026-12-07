@@ -4,7 +4,7 @@
 1. Install required packages:
     ```bash 
     pip install pandas
-    matplotlip seaborn
+    matplotlib seaborn
 2. run: 
    ```bash   
    capstone_angelvalencia.py
